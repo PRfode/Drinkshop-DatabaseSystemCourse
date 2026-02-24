@@ -6,7 +6,7 @@ namespace DrinkShopSystem
 {
     public static class DatabaseService
     {
-        private static string connectionString = "Data Source=localhost/FREE;User Id=sys;Password=20210212; DBA Privilege = SYSDBA;";
+        private static string connectionString = "Data Source=localhost/FREE;User Id=sys;Password=your_password; DBA Privilege = SYSDBA;";
         
         public static string ConnectionString
         {
